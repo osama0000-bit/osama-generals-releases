@@ -1,8 +1,8 @@
 {
-  "versionCode": 10557,
-  "versionName": "V1.3",
-  "apkUrl": "https://github.com/osama0000-bit/osama-generals-releases/releases/download/V1.3/Osama-Generals-ZeroHour-V1.3.apk",
-  "sha256": "7a7eed15073cfa0ec9883490fcfab11d2eafa0d38c4e9e4d8607e72a0e5fdde3",
-  "notes": "First Osama Generals release. Package com.osamagenerals.zerohour. Update and mods catalog now read from Osama's repository, with Elias online compatibility preserved.",
-  "notesAr": "أول إصدار من نسخة أسامة. اسم الحزمة com.osamagenerals.zerohour. التحديثات وكتالوج المودات صارت من مستودع أسامة، مع الحفاظ على توافق أونلاين إلياس."
+  "versionCode": 10558,
+  "versionName": "V1.4",
+  "apkUrl": "https://github.com/osama0000-bit/osama-generals-releases/releases/download/V1.4/Osama-Generals-ZeroHour-V1.4.apk",
+  "sha256": "3ae47ad89fe1b5e2242863eb98db6bb4177b7ec07a1c707ab49de79e58296dd2",
+  "notes": "Fixed startup crash from V1.3 by rebuilding the APK cleanly. Package com.osamagenerals.zerohour. Elias online compatibility preserved.",
+  "notesAr": "إصلاح إغلاق التطبيق عند الفتح في V1.3 عبر إعادة بناء الAPK بشكل نظيف. اسم الحزمة com.osamagenerals.zerohour، مع الحفاظ على توافق أونلاين إلياس."
 }
