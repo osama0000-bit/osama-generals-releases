@@ -1,8 +1,9 @@
 {
-  "versionCode": 10558,
-  "versionName": "V1.4",
-  "apkUrl": "https://github.com/osama0000-bit/osama-generals-releases/releases/download/V1.4/Osama-Generals-ZeroHour-V1.4.apk",
-  "sha256": "3ae47ad89fe1b5e2242863eb98db6bb4177b7ec07a1c707ab49de79e58296dd2",
-  "notes": "Fixed startup crash from V1.3 by rebuilding the APK cleanly. Package com.osamagenerals.zerohour. Elias online compatibility preserved.",
-  "notesAr": "إصلاح إغلاق التطبيق عند الفتح في V1.3 عبر إعادة بناء الAPK بشكل نظيف. اسم الحزمة com.osamagenerals.zerohour، مع الحفاظ على توافق أونلاين إلياس."
+  "versionCode": 10610,
+  "versionName": "V2.0",
+  "apkUrl": "https://github.com/osama0000-bit/osama-generals-releases/releases/download/V2.0/Osama-Generals-ZeroHour-V2.0.apk",
+  "sha256": "7c9919389106e5b01d3e4224e7e9bca90e97a4088f3320b08fa8a281d5ba7df9",
+  "sizeBytes": 46914801,
+  "notes": "V2.0 update based on the latest Elias release: online disconnect and connection fixes, exact disconnect reason on screen, Android rooms visible, map transfer and chat fixes, and lower delay. Both players must update before playing together. Important: signed with a new key, so uninstall V1.4 first, then install this version.",
+  "notesAr": "تحديث V2.0 مبني على آخر نسخة إلياس: إصلاح انقطاع الأونلاين والاتصال، إظهار سبب الانقطاع على الشاشة، إظهار غرف الأندرويد، إصلاح نقل الخرائط والشات، وتقليل التأخير. لازم اللاعبين الاثنين يحدّثوا قبل اللعب معاً. تنبيه مهم: النسخة موقّعة بمفتاح جديد، فاحذف V1.4 أولاً ثم ثبّت هذه النسخة."
 }
